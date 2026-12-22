@@ -1,10 +1,3 @@
-<a href="https://edgshirley.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/valley-spring.gif">
-    <img src="assets/valley-summer.gif" width="100%" alt="Pixel art valley with snowy mountains, a forest, a willow on a lake and a wizard on a rock">
-  </picture>
-</a>
-
 <h1 align="center">Edward Shirley</h1>
 
 <p align="center">
@@ -21,3 +14,10 @@ MSc Computational Finance student at UCL.
 2x Dean's Commendations (University of Exeter) · Joint 1st worldwide, IMC Prosperity IV (Round 1 manual challenge)
 
 **Dream project:** an in-depth simulated space economy with resource scarcity and functioning market dynamics.
+
+<a href="https://edgshirley.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/valley-spring-faded.gif">
+    <img src="assets/valley-summer-faded.gif" width="100%" alt="Pixel art valley with snowy mountains, a forest, a willow on a lake and a wizard on a rock">
+  </picture>
+</a>
